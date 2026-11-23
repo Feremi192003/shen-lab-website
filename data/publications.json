@@ -2,8 +2,8 @@
   "meta": {
     "source": "Shen Lab public Zotero library",
     "zoteroGroup": 2660547,
-    "updated": "2026-11-16T16:58:53.704Z",
-    "count": 99
+    "updated": "2026-11-23T19:13:26.476Z",
+    "count": 98
   },
   "publications": [
     {
@@ -31,6 +31,22 @@
       "doi": "10.1021/jacsau.5c01666",
       "url": "https://pubs.acs.org/doi/abs/10.1021/jacsau.5c01666",
       "topics": []
+    },
+    {
+      "year": 2026,
+      "type": "Journal article",
+      "title": "Predicting protein electrostatics with protein language models",
+      "authors": "Shen, Mingzhe; Dayhoff II, Guy W.; Kortzak, Daniel; Shen, Jana",
+      "journal": "Nature Communications",
+      "volume": "17",
+      "issue": "1",
+      "pages": "11904",
+      "doi": "10.1038/s41467-026-78406-y",
+      "url": "https://www.nature.com/articles/s41467-026-78406-y",
+      "topics": [
+        "Computational biophysics",
+        "Machine learning"
+      ]
     },
     {
       "year": 2026,
@@ -100,19 +116,6 @@
     {
       "year": 2025,
       "type": "Journal article",
-      "title": "KaMLs for Predicting Protein p <i>K</i><sub>a</sub> Values and Ionization States: Are Trees All You Need?",
-      "authors": "Shen, Mingzhe; Kortzak, Daniel; Ambrozak, Simon; Bhatnagar, Shubham; Buchanan, Ian; Liu, Ruibin; Shen, Jana",
-      "journal": "Journal of Chemical Theory and Computation",
-      "volume": "21",
-      "issue": "3",
-      "pages": "1446-1458",
-      "doi": "10.1021/acs.jctc.4c01602",
-      "url": "https://pubs.acs.org/doi/10.1021/acs.jctc.4c01602",
-      "topics": []
-    },
-    {
-      "year": 2025,
-      "type": "Journal article",
       "title": "Mechanism of dimer selectivity and binding cooperativity of BRAF inhibitors",
       "authors": "Clayton, Joseph; Romany, Aarion; Matenoglou, Evangelia; Gavathiotis, Evripidis; Poulikakos, Poulikos I; Shen, Jana",
       "journal": "eLife",
@@ -121,19 +124,6 @@
       "pages": "RP95334",
       "doi": "10.7554/eLife.95334",
       "url": "https://elifesciences.org/articles/95334",
-      "topics": []
-    },
-    {
-      "year": 2025,
-      "type": "Preprint",
-      "title": "Protein Electrostatic Properties are Fine-Tuned Through Evolution",
-      "authors": "Shen, Mingzhe; Dayhoff, Guy W.; Shen, Jana",
-      "journal": "bioRxiv",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "doi": "10.1101/2025.04.17.649309",
-      "url": "https://www.biorxiv.org/content/10.1101/2025.04.17.649309v1",
       "topics": []
     },
     {
